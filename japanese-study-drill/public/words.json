@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "jp": "ねこ",
+    "reading": "neko",
+    "pt": ["gato"]
+  },
+  {
+    "id": "2",
+    "jp": "いぬ",
+    "reading": "inu",
+    "pt": ["cachorro", "cão"]
+  },
+  {
+    "id": "3",
+    "jp": "たべる",
+    "reading": "taberu",
+    "pt": ["comer"]
+  }
+]
